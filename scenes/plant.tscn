@@ -69,6 +69,9 @@ _data = {
 [node name="Plant" type="VBoxContainer" unique_id=1086261189]
 script = ExtResource("1_svqrt")
 
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1236364173]
+position = Vector2(32, 0)
+
 [node name="Texture" type="TextureRect" parent="." unique_id=1719343955]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2

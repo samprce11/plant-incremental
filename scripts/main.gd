@@ -5,6 +5,7 @@ extends Control
 @onready var buy_button: Button = $MarginContainer/VBoxContainer/HBoxContainer/RightHBoxContainer/BuyContainer/BuyButton
 @onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var grid_container: GridContainer = $MarginContainer/VBoxContainer/ScrollContainer/GridContainer
+@onready var plant_base: Plant = $MarginContainer/VBoxContainer/ScrollContainer/GridContainer/Plant
 
 const plant_scene: PackedScene = preload("uid://df8crb675wvjj")
 
@@ -19,6 +20,7 @@ func _ready() -> void:
 	money_label.text = "$ %.2f" % displayed_money
 	
 	buy_button.pressed.connect(_on_buy_button_pressed)
+	plant_base.plant_harvested.connect(_on_plant_harvested)
 
 func _on_buy_button_pressed() -> void:
 		var new_plant = plant_scene.instantiate()

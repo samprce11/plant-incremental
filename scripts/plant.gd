@@ -5,6 +5,8 @@ signal plant_harvested
 
 @onready var button: Button = $Button
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var texture: TextureRect = $Texture
+@onready var marker_2d: Marker2D = $Marker2D
 
 const money_popup_scene: PackedScene = preload("uid://dx4iokwndd6pc")
 
@@ -19,16 +21,18 @@ func _on_button_pressed():
 		button.disabled = true
 		button.text = "..."
 		await animation_player.animation_finished
+		# TODO: add a squish tween
 		button.text = "Harvest"
 		button.disabled = false
 		state = "grown"
 		
 	elif state == "grown":
+		# TODO: add a squash tween here
 		animation_player.play("RESET")
 		animation_player.seek(0.0, false)
 		button.text = "Plant"
 		state = "not grown"
 		plant_harvested.emit()
 		var money_popup = money_popup_scene.instantiate()
-		add_child(money_popup)
-		money_popup.popup(15.00, Vector2(global_position.x, global_position.y - 64))
+		marker_2d.add_child(money_popup)
+		money_popup.popup(15.00, money_popup.global_position)

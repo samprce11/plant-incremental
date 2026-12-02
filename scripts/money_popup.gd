@@ -1,7 +1,7 @@
 extends Label
 
 func popup(amount: float, start_pos: Vector2):
-	text = "%.2f" % amount
+	text = "$ %.2f" % amount
 	global_position = start_pos
 	
 	var tween = create_tween().set_parallel(true)
