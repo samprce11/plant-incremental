@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://k5e2mvu0kbar"]
+
+[ext_resource type="Texture2D" uid="uid://dtntmclpayb28" path="res://art/ui/BlackandWhiteUI.png" id="1_1eco6"]
+[ext_resource type="Script" uid="uid://dty3q1ec7raq6" path="res://scripts/cursor.gd" id="2_s0nli"]
+
+[node name="Cursor" type="Sprite2D" unique_id=691987828]
+z_index = 4096
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("1_1eco6")
+offset = Vector2(4.165, 5.91)
+region_enabled = true
+region_rect = Rect2(323, 113, 11, 14)
+script = ExtResource("2_s0nli")

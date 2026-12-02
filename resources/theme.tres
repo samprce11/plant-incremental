@@ -48,7 +48,7 @@ region_rect = Rect2(337, 18, 14, 13)
 
 [resource]
 default_font = ExtResource("1_d4nwg")
-default_font_size = 16
+default_font_size = 18
 Button/styles/disabled = SubResource("StyleBoxTexture_owntx")
 Button/styles/hover = SubResource("StyleBoxTexture_7ct1h")
 Button/styles/normal = SubResource("StyleBoxTexture_b751m")
