@@ -1,0 +1,55 @@
+[gd_resource type="Theme" format=3 uid="uid://dst8tc4r2q74n"]
+
+[ext_resource type="Texture2D" uid="uid://dtntmclpayb28" path="res://art/ui/BlackandWhiteUI.png" id="1_7ct1h"]
+[ext_resource type="FontFile" uid="uid://h1l3yxokgtd1" path="res://resources/BoldPixels.ttf" id="1_d4nwg"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7ct1h"]
+load_path = "res://.godot/imported/BlackandWhiteUI.png-93ea54c73f0175f8482e798aecbf55a8.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_owntx"]
+content_margin_left = 8.0
+content_margin_right = 8.0
+texture = SubResource("CompressedTexture2D_7ct1h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(305, 18, 14, 13)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7ct1h"]
+content_margin_left = 8.0
+content_margin_right = 8.0
+texture = ExtResource("1_7ct1h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(337, 2, 14, 13)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b751m"]
+content_margin_left = 8.0
+content_margin_right = 8.0
+texture = ExtResource("1_7ct1h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(289, 1, 14, 14)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_886mr"]
+content_margin_left = 8.0
+content_margin_right = 8.0
+texture = ExtResource("1_7ct1h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(337, 18, 14, 13)
+
+[resource]
+default_font = ExtResource("1_d4nwg")
+default_font_size = 16
+Button/styles/disabled = SubResource("StyleBoxTexture_owntx")
+Button/styles/hover = SubResource("StyleBoxTexture_7ct1h")
+Button/styles/normal = SubResource("StyleBoxTexture_b751m")
+Button/styles/pressed = SubResource("StyleBoxTexture_886mr")

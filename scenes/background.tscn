@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://iljj3h45afbo"]
+
+[ext_resource type="Shader" uid="uid://b52w2ft87oden" path="res://shader/background.gdshader" id="1_bkp1e"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_o5a4c"]
+shader = ExtResource("1_bkp1e")
+shader_parameter/bottom_color = Color(0, 0, 0, 1)
+shader_parameter/top_color = Color(0, 0, 0, 1)
+shader_parameter/wave_amp = 0.0
+shader_parameter/wave_size = 0.0
+shader_parameter/wave_time_mul = 0.0
+shader_parameter/total_phases = 0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bkp1e"]
+shader = ExtResource("1_bkp1e")
+shader_parameter/bottom_color = Color(1, 0.8745098, 0.87058824, 1)
+shader_parameter/top_color = Color(0.41568628, 0.48235294, 0.63529414, 1)
+shader_parameter/wave_amp = 0.1600000076
+shader_parameter/wave_size = 1.9200000437
+shader_parameter/wave_time_mul = 0.33000001241512
+shader_parameter/total_phases = 13
+
+[sub_resource type="QuadMesh" id="QuadMesh_2iv3x"]
+
+[node name="Background" type="Node2D" unique_id=276777117]
+material = SubResource("ShaderMaterial_o5a4c")
+scale = Vector2(9.984375, 7.5000005)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=239786741]
+material = SubResource("ShaderMaterial_bkp1e")
+position = Vector2(30.447575, 34.666664)
+rotation = -3.1415927
+scale = Vector2(119.124115, 103.07999)
+mesh = SubResource("QuadMesh_2iv3x")
